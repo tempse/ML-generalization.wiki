@@ -49,3 +49,8 @@ All arguments that are known ones for the function given in `data_read_func` can
 ### Configure model parameters in `model_params.conf`
 In this configuration file, a virtually arbitrary number of model parameter sections can be defined. All models that are defined here are processed by the program. Parameters that are not explicitly specified here take on their scikit-learn default values
 > The section header (the string between the square brackets) must be identical to the scikit-learn model name of the algorithm (e.g., "KNeighborsClassifier", "RandomForestClassifier",...)!
+
+## Results output structure
+
+Each program run, a unique *session folder* is created in the subfolder `output/` that contains date and time of when the script was started. All output files of the particular run are stored in this folder. Per default, only the 20 latest sessions folders are kept and older ones are removed when the program is started again. In this way, the results are not only clearly separated for each program run, but accidental overwriting of old results can be largely avoided.
+> The automatic cleanup of old session folders can be deactivated altogether by setting `keep_sessions=None` at initialization of the `OutputManager` object in the source code.
