@@ -13,6 +13,12 @@ python setup.py install
 ```
 > The numpy installation has to be done first explicitly.
 
+Alternatively, one can run (again, preferably in a Python3 virtual environment)
+```
+pip install numpy
+pip install -r requirements.txt
+```
+
 ## Run and control the software
 
 In order to execute the program, run `python generalization.py`.
