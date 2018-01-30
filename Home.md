@@ -1,6 +1,4 @@
-Welcome to the ML-generalization wiki!**
-
-# ML-generalization -- A Python Framework for Studies of Machine Learning Classifier Generalization
+# ML-generalization, A Python Framework for Studies of Machine Learning Classifier Generalization
 
 This is the documentation of the software which has been developed in the course of the Machine Learning lecture 184.702 at TU Wien.
 
@@ -51,7 +49,3 @@ All arguments that are known ones for the function given in `data_read_func` can
 ### Configure model parameters in `model_params.conf`
 In this configuration file, a virtually arbitrary number of model parameter sections can be defined. All models that are defined here are processed by the program. Parameters that are not explicitly specified here take on their scikit-learn default values
 > The section header (the string between the square brackets) must be identical to the scikit-learn model name of the algorithm (e.g., "KNeighborsClassifier", "RandomForestClassifier",...)!
-
-## View the results
-
-...
